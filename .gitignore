@@ -1,0 +1,5 @@
+model/model.pkl
+data/dataset.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
